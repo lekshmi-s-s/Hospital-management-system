@@ -1,0 +1,36 @@
+li:hover{
+    background-color: blueviolet;
+    border-radius:10px ;
+    border:1px grey solid;
+}
+.about-inline {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 20px;
+
+}
+.about-inline img{
+    width: 200px;
+    height: auto;
+    border-radius: 8px;
+}
+
+.about-inline p{
+    font-size: 18px;
+    color: black;
+
+    line-height: 1.6;
+}
+.social-links{
+    margin-top: 20px;
+}
+.social-links a{
+    margin-right: 15px;
+    text-decoration: none;
+    color: #333;
+    font-size: 18px;
+}
+.social-links a:hover{
+    color:blanchedalmond;
+}
